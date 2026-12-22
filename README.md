@@ -64,6 +64,7 @@ Explore os módulos abaixo — cada um é uma pasta com materiais organizados:
 ### `9. Ferramentas e Softwares`
 - Engines (Unity, Unreal, Godot)
 - Ferramentas de prototipagem (Figma, Twine, Inkle)
+  - [Quarry](https://thestoryshack.com/pt/writer/interactive-story-maker/) permite criar e testar diálogos com escolhas e finais alternativos sem programar.
 - Mapeamento e documentação (Miro, Notion)
 
 ### `10. Produção e Indústria`
